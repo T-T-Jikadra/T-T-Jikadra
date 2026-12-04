@@ -133,7 +133,7 @@ goal: Build amazing mobile applications 🚀
 
 <div align="center">
 
-### 💬 "Code. Learn. Build Something Useful. Earn. Repeat."
+### 💬 "Code. Learn. Build Useful Stuffs. Earn. Repeat."
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=100&section=footer" width="100%" />
 
