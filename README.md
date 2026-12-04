@@ -14,15 +14,15 @@
 
 ## 👨‍💻 About Me
 
-Hey! I'm **Tejas Jikadra**, a passionate Mobile Application Developer who loves building applications and exploring new technologies.
+Hey! I'm Tejas Jikadra, a passionate Mobile Application Developer who loves building practical, user-friendly mobile applications that make everyday life easier. I'm always excited to explore new technologies, learn new skills, and turn creative ideas into meaningful digital solutions. 🚀
 
 - 🔭 Exploring mobile application development.
-- 🌱 Currently learning **Flutter & Dart**.
-- 💡 Interested in software development and problem-solving.
+- 🌱 Exploring in-depth knowledge of **Flutter & Dart**.
+- 💡 Interested in software development and problem-solving .
 - 🐛 Solving bugs and writing code since **2023**.
 - 💻 Always excited to learn new technologies.
 - 🎯 Goal: Build useful, scalable, and user-friendly applications.
-- ⚡ Fun fact: Every bug is just an unexpected feature! 😄
+- ⚡ Fun fact: Every bug is just an UNEXPECTED FEATURE - So enjoy it since team fixes it !!! 😄
 
 ---
 
