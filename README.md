@@ -81,6 +81,14 @@ goal: Build amazing mobile applications 🚀
 
 ## 🔥 Contribution Streak
 
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=T-T-Jikadra&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages" />
+
+</div>
+
+
 <div align="center">
 
 <img src="https://streak-stats.demolab.com?user=T-T-Jikadra&theme=tokyonight&hide_border=true" width="70%" />
@@ -93,6 +101,14 @@ goal: Build amazing mobile applications 🚀
 
 ## 📈 Contribution Activity
 
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=T-T-Jikadra&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Activity Graph" />
+
+</div>
+
+
 <div align="center">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=T-T-Jikadra&theme=tokyo-night&hide_border=true" width="100%" />
@@ -104,6 +120,14 @@ goal: Build amazing mobile applications 🚀
 <!-- SNAKE ANIMATION -->
 
 ## 🐍 Watch My Contributions Get Eaten!
+
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/T-T-Jikadra/T-T-Jikadra/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake" />
+
+</div>
+
 
 <div align="center">
 
